@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 610 355" role="img" aria-label="Kraf">
+<defs><linearGradient id="ink" x2=".2" y2="1"><stop stop-color="#b37932"/><stop offset=".35" stop-color="#ffe8ad"/><stop offset=".55" stop-color="#c9974f"/><stop offset=".75" stop-color="#ffde98"/><stop offset="1" stop-color="#aa6e30"/></linearGradient></defs>
+<g fill="url(#ink)" stroke="url(#ink)" stroke-width="1.4" stroke-linejoin="round">
+<path d="M72 147C32 139 144 60 206 31Q226 20 209 46C140 142 66 247 8 345Q17 307 88 194L207 35C140 70 52 131 72 147Z"/>
+<path d="M31 220Q174 135 274 61Q251 94 107 184Q142 213 224 269Q179 249 98 191Z"/>
+<path d="M160 219Q204 148 219 143Q225 142 209 169Q242 133 260 133Q255 148 243 151L251 138Q219 153 166 217Z"/>
+<path fill-rule="evenodd" d="M326 140C328 111 266 154 260 181Q256 205 308 151Q287 200 362 144Q303 180 322 145L333 131L322 136ZM315 141Q248 211 279 171Q306 139 315 141Z"/>
+<path d="M336 289Q355 239 375 154C398 53 478 -34 461 23Q451 58 390 121Q359 251 336 289ZM394 110Q455 47 459 12Q432 23 394 110Z" fill-rule="evenodd"/>
+<path d="M324 173Q387 138 475 114Q417 126 324 166Z"/>
+<path d="M40 313C141 227 450 152 604 182C431 165 150 239 40 313Z"/>
+</g></svg>

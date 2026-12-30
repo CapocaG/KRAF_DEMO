@@ -1,0 +1,13 @@
+node_modules/
+dist/
+
+.env
+.env.*
+!.env.example
+
+.npm-cache/
+package/
+npm.tgz
+
+exec-*.png
+qa-*.png
